@@ -33,3 +33,5 @@ target
 
 # Modjo
 .modjo/
+# CLAUDE.md generado por rumbo-sync (regenerable, no versionar)
+/CLAUDE.md
